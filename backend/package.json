@@ -1,0 +1,19 @@
+{
+  "name": "mq2-gas-guard-backend",
+  "version": "1.0.0",
+  "description": "Express backend for MQ-2 Gas Guard",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^14.7.0"
+  }
+}

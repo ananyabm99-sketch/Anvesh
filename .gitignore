@@ -1,0 +1,11 @@
+# Firebase private credentials
+backend/secrets/
+backend/.env
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
